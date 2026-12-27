@@ -6,6 +6,7 @@ Todos os modelos dos vídeos, grátis para abrir, modificar e imprimir.
 |---|---|---|---|---|
 | 0 | Porta-lápis | [00-porta-lapis.sc](00-porta-lapis.sc) | [00-porta-lapis.stl](00-porta-lapis.stl) | [Ver o vídeo](https://youtu.be/PQOrxo7mtK4) |
 | 1 | Enrolador de cabo | [01-enrolador-de-cabo.sc](01-enrolador-de-cabo.sc) | [01-enrolador-de-cabo.stl](01-enrolador-de-cabo.stl) | [Ver o vídeo](https://youtu.be/TfEXgOqSpnw) |
+| 2 | Suporte de celular | [02-suporte-de-celular.sc](02-suporte-de-celular.sc) | [02-suporte-de-celular.stl](02-suporte-de-celular.stl) | [Ver o vídeo](https://youtu.be/y6PKAFI_y94) |
 
 ## Baixar
 
