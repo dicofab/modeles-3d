@@ -13,4 +13,4 @@
 
 **[NavigationCube.sc](cube-de-navigation/NavigationCube.sc)**
 
-[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) · DiCoFab
+[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) · DiCoFab · [contact@dicofab.com](mailto:contact@dicofab.com)
