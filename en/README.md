@@ -6,6 +6,7 @@ All the models from the videos, free to open, change and print.
 |---|---|---|---|---|
 | 0 | Pencil holder | [00-pencil-holder.sc](00-pencil-holder.sc) | [00-pencil-holder.stl](00-pencil-holder.stl) | [Watch the video](https://youtu.be/1bwxFjEguXU) |
 | 1 | Cable winder | [01-cable-winder.sc](01-cable-winder.sc) | [01-cable-winder.stl](01-cable-winder.stl) | [Watch the video](https://youtu.be/vDpsVkX_drM) |
+| 2 | Phone stand | [02-phone-stand.sc](02-phone-stand.sc) | [02-phone-stand.stl](02-phone-stand.stl) | [Watch the video](https://youtu.be/xpLBm3MHx6E) |
 
 ## Download
 
