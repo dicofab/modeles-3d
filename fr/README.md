@@ -1,0 +1,24 @@
+# DiCoFab : Modèles 3D des tutoriels
+
+Tous les modèles des vidéos, à ouvrir, modifier et imprimer gratuitement.
+
+| Épisode | Modèle | SolidCraft | Impression 3D | Vidéo |
+|---|---|---|---|---|
+| 0 | Pot à crayons | [00-pot-a-crayons.sc](00-pot-a-crayons.sc) | [00-pot-a-crayons.stl](00-pot-a-crayons.stl) | [Voir la vidéo](https://youtu.be/BicsTC0hh0c) |
+| 1 | Enrouleur de câble | [01-enrouleur-de-cable.sc](01-enrouleur-de-cable.sc) | [01-enrouleur-de-cable.stl](01-enrouleur-de-cable.stl) | [Voir la vidéo](https://youtu.be/NnWvyFLCC9M) |
+
+## Télécharger
+
+Ouvrez le fichier voulu, puis cliquez sur le bouton de téléchargement, en haut à droite.
+
+Les fichiers `.sc` s'ouvrent avec SolidCraft (version 0.73 ou plus récente). Les fichiers `.stl` servent à l'impression 3D.
+
+## Installer le cube de navigation
+
+1. Ouvrez [NavigationCube.sc](../cube-de-navigation/NavigationCube.sc) dans SolidCraft.
+2. Faites un clic droit sur le trièdre, puis choisissez **Personnalisé**.
+3. Cliquez sur le cube, puis sur **OK**.
+
+## Licence
+
+[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) : réutilisez et modifiez ces modèles librement, en citant DiCoFab.
