@@ -5,7 +5,7 @@
 | Урок | Модель | SolidCraft | 3D-печать | Видео |
 |---|---|---|---|---|
 | 0 | Стакан для карандашей | [00-pencil-holder.sc](00-pencil-holder.sc) | [00-pencil-holder.stl](00-pencil-holder.stl) | [Смотреть видео](https://youtu.be/W7emTafOHbY) |
-| 1 | Катушка для кабеля | [01-cable-winder.sc](01-cable-winder.sc) | [01-cable-winder.stl](01-cable-winder.stl) | - |
+| 1 | Катушка для кабеля | [01-cable-winder.sc](01-cable-winder.sc) | [01-cable-winder.stl](01-cable-winder.stl) | [Смотреть видео](https://youtu.be/LHvRAEVrbGA) |
 
 ## Скачать
 
