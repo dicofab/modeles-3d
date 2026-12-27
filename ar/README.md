@@ -1,0 +1,28 @@
+<div dir="rtl">
+
+# DiCoFab: النماذج ثلاثية الأبعاد للدروس
+
+كل نماذج الفيديوهات، مجانية للفتح والتعديل والطباعة.
+
+| الدرس | النموذج | SolidCraft | الطباعة ثلاثية الأبعاد | الفيديو |
+|---|---|---|---|---|
+| 0 | حامل الأقلام | [00-pencil-holder.sc](00-pencil-holder.sc) | [00-pencil-holder.stl](00-pencil-holder.stl) | [شاهد الفيديو](https://youtu.be/9MbpvxrNURc) |
+| 1 | بكرة للف الكابلات | [01-cable-winder.sc](01-cable-winder.sc) | [01-cable-winder.stl](01-cable-winder.stl) | [شاهد الفيديو](https://youtu.be/z0PUR1P5mNY) |
+
+## التنزيل
+
+افتح الملف الذي تريده، ثم انقر على زر التنزيل في الأعلى على اليمين.
+
+تُفتح ملفات `.sc` ببرنامج SolidCraft (الإصدار 0.73 أو أحدث). أما ملفات `.stl` فهي للطباعة ثلاثية الأبعاد.
+
+## تثبيت مكعب التنقل
+
+1. افتح [NavigationCube.sc](../cube-de-navigation/NavigationCube.sc) في SolidCraft.
+2. انقر بالزر الأيمن على المحاور، ثم اختر **مخصص**.
+3. انقر على المكعب، ثم على **OK**.
+
+## الرخصة
+
+[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/): استعملوا هذه النماذج وعدّلوها بحرية، مع ذكر DiCoFab.
+
+</div>
