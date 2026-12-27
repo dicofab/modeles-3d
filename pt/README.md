@@ -1,0 +1,24 @@
+# DiCoFab: Modelos 3D dos tutoriais
+
+Todos os modelos dos vídeos, grátis para abrir, modificar e imprimir.
+
+| Episódio | Modelo | SolidCraft | Impressão 3D | Vídeo |
+|---|---|---|---|---|
+| 0 | Porta-lápis | [00-porta-lapis.sc](00-porta-lapis.sc) | [00-porta-lapis.stl](00-porta-lapis.stl) | [Ver o vídeo](https://youtu.be/PQOrxo7mtK4) |
+| 1 | Enrolador de cabo | [01-enrolador-de-cabo.sc](01-enrolador-de-cabo.sc) | [01-enrolador-de-cabo.stl](01-enrolador-de-cabo.stl) | - |
+
+## Baixar
+
+Abra o arquivo que quiser e clique no botão de download, no canto superior direito.
+
+Os arquivos `.sc` abrem no SolidCraft (versão 0.73 ou mais recente). Os arquivos `.stl` servem para a impressão 3D.
+
+## Instalar o cubo de navegação
+
+1. Abra [NavigationCube.sc](../cube-de-navigation/NavigationCube.sc) no SolidCraft.
+2. Clique com o botão direito nos eixos e escolha **Personalizado**.
+3. Clique no cubo e depois em **OK**.
+
+## Licença
+
+[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/): reutilize e modifique estes modelos livremente, citando a DiCoFab.
