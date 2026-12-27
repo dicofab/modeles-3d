@@ -6,6 +6,7 @@ Tous les modèles des vidéos, à ouvrir, modifier et imprimer gratuitement.
 |---|---|---|---|---|
 | 0 | Pot à crayons | [00-pot-a-crayons.sc](00-pot-a-crayons.sc) | [00-pot-a-crayons.stl](00-pot-a-crayons.stl) | [Voir la vidéo](https://youtu.be/BicsTC0hh0c) |
 | 1 | Enrouleur de câble | [01-enrouleur-de-cable.sc](01-enrouleur-de-cable.sc) | [01-enrouleur-de-cable.stl](01-enrouleur-de-cable.stl) | [Voir la vidéo](https://youtu.be/NnWvyFLCC9M) |
+| 2 | Support de téléphone | [02-support-de-telephone.sc](02-support-de-telephone.sc) | [02-support-de-telephone.stl](02-support-de-telephone.stl) | [Voir la vidéo](https://youtu.be/qtt3s4Qk3pA) |
 
 ## Télécharger
 
