@@ -1,0 +1,24 @@
+# DiCoFab: Modelos 3D de los tutoriales
+
+Todos los modelos de los vídeos, gratis para abrir, modificar e imprimir.
+
+| Episodio | Modelo | SolidCraft | Impresión 3D | Vídeo |
+|---|---|---|---|---|
+| 0 | Portalápices | [00-portalapices.sc](00-portalapices.sc) | [00-portalapices.stl](00-portalapices.stl) | [Ver el vídeo](https://youtu.be/Ahgno_0SWrM) |
+| 1 | Enrollador de cables | [01-enrollador-de-cables.sc](01-enrollador-de-cables.sc) | [01-enrollador-de-cables.stl](01-enrollador-de-cables.stl) | [Ver el vídeo](https://youtu.be/-lQIZLp1DBA) |
+
+## Descargar
+
+Abre el archivo que quieras y haz clic en el botón de descarga, arriba a la derecha.
+
+Los archivos `.sc` se abren con SolidCraft (versión 0.73 o posterior). Los archivos `.stl` sirven para la impresión 3D.
+
+## Instalar el cubo de navegación
+
+1. Abre [NavigationCube.sc](../cube-de-navigation/NavigationCube.sc) en SolidCraft.
+2. Haz clic derecho sobre los ejes y elige **Personalizado**.
+3. Haz clic en el cubo y luego en **OK**.
+
+## Licencia
+
+[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/): reutiliza y modifica estos modelos libremente, citando a DiCoFab.
