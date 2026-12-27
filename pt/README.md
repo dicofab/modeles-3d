@@ -5,7 +5,7 @@ Todos os modelos dos vídeos, grátis para abrir, modificar e imprimir.
 | Episódio | Modelo | SolidCraft | Impressão 3D | Vídeo |
 |---|---|---|---|---|
 | 0 | Porta-lápis | [00-porta-lapis.sc](00-porta-lapis.sc) | [00-porta-lapis.stl](00-porta-lapis.stl) | [Ver o vídeo](https://youtu.be/PQOrxo7mtK4) |
-| 1 | Enrolador de cabo | [01-enrolador-de-cabo.sc](01-enrolador-de-cabo.sc) | [01-enrolador-de-cabo.stl](01-enrolador-de-cabo.stl) | - |
+| 1 | Enrolador de cabo | [01-enrolador-de-cabo.sc](01-enrolador-de-cabo.sc) | [01-enrolador-de-cabo.stl](01-enrolador-de-cabo.stl) | [Ver o vídeo](https://youtu.be/TfEXgOqSpnw) |
 
 ## Baixar
 
