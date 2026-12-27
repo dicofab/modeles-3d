@@ -8,6 +8,7 @@
 |---|---|---|---|---|
 | 0 | حامل الأقلام | [‎00-pencil-holder.sc](00-pencil-holder.sc) | [‎00-pencil-holder.stl](00-pencil-holder.stl) | [شاهد الفيديو](https://youtu.be/9MbpvxrNURc) |
 | 1 | بكرة للف الكابلات | [‎01-cable-winder.sc](01-cable-winder.sc) | [‎01-cable-winder.stl](01-cable-winder.stl) | [شاهد الفيديو](https://youtu.be/z0PUR1P5mNY) |
+| 2 | حامل للهاتف | [‎02-phone-stand.sc](02-phone-stand.sc) | [‎02-phone-stand.stl](02-phone-stand.stl) | [شاهد الفيديو](https://youtu.be/BGWQiixtsDk) |
 
 ## التنزيل
 
