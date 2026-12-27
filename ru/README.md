@@ -6,6 +6,7 @@
 |---|---|---|---|---|
 | 0 | Стакан для карандашей | [00-pencil-holder.sc](00-pencil-holder.sc) | [00-pencil-holder.stl](00-pencil-holder.stl) | [Смотреть видео](https://youtu.be/W7emTafOHbY) |
 | 1 | Катушка для кабеля | [01-cable-winder.sc](01-cable-winder.sc) | [01-cable-winder.stl](01-cable-winder.stl) | [Смотреть видео](https://youtu.be/LHvRAEVrbGA) |
+| 2 | Подставка для телефона | [02-phone-stand.sc](02-phone-stand.sc) | [02-phone-stand.stl](02-phone-stand.stl) | [Смотреть видео](https://youtu.be/y8zvoz1Cwuo) |
 
 ## Скачать
 
