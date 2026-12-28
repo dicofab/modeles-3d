@@ -9,12 +9,13 @@
 | 0 | حامل الأقلام | [‎00-pencil-holder.sc](00-pencil-holder.sc) | [‎00-pencil-holder.stl](00-pencil-holder.stl) | [شاهد الفيديو](https://youtu.be/9MbpvxrNURc) |
 | 1 | بكرة للف الكابلات | [‎01-cable-winder.sc](01-cable-winder.sc) | [‎01-cable-winder.stl](01-cable-winder.stl) | [شاهد الفيديو](https://youtu.be/z0PUR1P5mNY) |
 | 2 | حامل للهاتف | [‎02-phone-stand.sc](02-phone-stand.sc) | [‎02-phone-stand.stl](02-phone-stand.stl) | [شاهد الفيديو](https://youtu.be/BGWQiixtsDk) |
+| 3 | مقبض محزز | [‎03-knurled-knob.sc](03-knurled-knob.sc) | [‎03-knurled-knob.stl](03-knurled-knob.stl) | [شاهد الفيديو](https://youtu.be/YgepqiwuF2Q) |
 
 ## التنزيل
 
 افتح الملف الذي تريده، ثم انقر على زر التنزيل في الأعلى على اليمين.
 
-تُفتح ملفات `.sc` ببرنامج SolidCraft (الإصدار 0.73 أو أحدث). أما ملفات `.stl` فهي للطباعة ثلاثية الأبعاد.
+تُفتح ملفات `.sc` ببرنامج SolidCraft (الإصدار 0.74 أو أحدث). أما ملفات `.stl` فهي للطباعة ثلاثية الأبعاد.
 
 ## تثبيت مكعب التنقل
 
