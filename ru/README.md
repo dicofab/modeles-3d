@@ -9,6 +9,7 @@
 | 2 | Подставка для телефона | [02-phone-stand.sc](02-phone-stand.sc) | [02-phone-stand.stl](02-phone-stand.stl) | [Смотреть видео](https://youtu.be/y8zvoz1Cwuo) |
 | 3 | Ручка с накаткой | [03-knurled-knob.sc](03-knurled-knob.sc) | [03-knurled-knob.stl](03-knurled-knob.stl) | [Смотреть видео](https://youtu.be/3Dhh-8usDlM) |
 | 4 | Кронштейн для полки | [04-shelf-bracket.sc](04-shelf-bracket.sc) | [04-shelf-bracket.stl](04-shelf-bracket.stl) | [Смотреть видео](https://youtu.be/9uzAk5JcP_M) |
+| 5 | Коробка для мелочей | [05-storage-box.sc](05-storage-box.sc) | [05-storage-box.stl](05-storage-box.stl) | [Смотреть видео](https://youtu.be/UyqW78ENa04) |
 
 ## Скачать
 

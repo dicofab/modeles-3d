@@ -9,6 +9,7 @@ Tous les modèles des vidéos, à ouvrir, modifier et imprimer gratuitement.
 | 2 | Support de téléphone | [02-support-de-telephone.sc](02-support-de-telephone.sc) | [02-support-de-telephone.stl](02-support-de-telephone.stl) | [Voir la vidéo](https://youtu.be/qtt3s4Qk3pA) |
 | 3 | Bouton moleté | [03-bouton-molete.sc](03-bouton-molete.sc) | [03-bouton-molete.stl](03-bouton-molete.stl) | [Voir la vidéo](https://youtu.be/5caeajNneNM) |
 | 4 | Équerre d'étagère | [04-equerre-d-etagere.sc](04-equerre-d-etagere.sc) | [04-equerre-d-etagere.stl](04-equerre-d-etagere.stl) | [Voir la vidéo](https://youtu.be/5q1lCffd-BI) |
+| 5 | Boîte de rangement | [05-boite-de-rangement.sc](05-boite-de-rangement.sc) | [05-boite-de-rangement.stl](05-boite-de-rangement.stl) | [Voir la vidéo](https://youtu.be/nAefznZ81kc) |
 
 ## Télécharger
 

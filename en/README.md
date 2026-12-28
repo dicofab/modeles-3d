@@ -9,6 +9,7 @@ All the models from the videos, free to open, change and print.
 | 2 | Phone stand | [02-phone-stand.sc](02-phone-stand.sc) | [02-phone-stand.stl](02-phone-stand.stl) | [Watch the video](https://youtu.be/xpLBm3MHx6E) |
 | 3 | Knurled knob | [03-knurled-knob.sc](03-knurled-knob.sc) | [03-knurled-knob.stl](03-knurled-knob.stl) | [Watch the video](https://youtu.be/8BEMElSxFtM) |
 | 4 | Shelf bracket | [04-shelf-bracket.sc](04-shelf-bracket.sc) | [04-shelf-bracket.stl](04-shelf-bracket.stl) | [Watch the video](https://youtu.be/3kswst5SOto) |
+| 5 | Storage box | [05-storage-box.sc](05-storage-box.sc) | [05-storage-box.stl](05-storage-box.stl) | [Watch the video](https://youtu.be/ZyMTxa8uSbQ) |
 
 ## Download
 
