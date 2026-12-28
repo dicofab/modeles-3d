@@ -12,6 +12,7 @@
 | 3 | مقبض محزز | [‎03-knurled-knob.sc](03-knurled-knob.sc) | [‎03-knurled-knob.stl](03-knurled-knob.stl) | [شاهد الفيديو](https://youtu.be/YgepqiwuF2Q) |
 | 4 | حامل رف | [‎04-shelf-bracket.sc](04-shelf-bracket.sc) | [‎04-shelf-bracket.stl](04-shelf-bracket.stl) | [شاهد الفيديو](https://youtu.be/Q2kEpRKurrM) |
 | 5 | علبة تخزين | [‎05-storage-box.sc](05-storage-box.sc) | [‎05-storage-box.stl](05-storage-box.stl) | [شاهد الفيديو](https://youtu.be/z3WJ1M8QrdY) |
+| 6 | علبة بغطاء | [‎06-box-with-lid.sc](06-box-with-lid.sc) | [العلبة](06-box.stl) · [الغطاء](06-lid.stl) | [شاهد الفيديو](https://youtu.be/aUWlyYOyrYA) |
 
 ## التنزيل
 

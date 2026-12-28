@@ -10,6 +10,7 @@
 | 3 | Ручка с накаткой | [03-knurled-knob.sc](03-knurled-knob.sc) | [03-knurled-knob.stl](03-knurled-knob.stl) | [Смотреть видео](https://youtu.be/3Dhh-8usDlM) |
 | 4 | Кронштейн для полки | [04-shelf-bracket.sc](04-shelf-bracket.sc) | [04-shelf-bracket.stl](04-shelf-bracket.stl) | [Смотреть видео](https://youtu.be/9uzAk5JcP_M) |
 | 5 | Коробка для мелочей | [05-storage-box.sc](05-storage-box.sc) | [05-storage-box.stl](05-storage-box.stl) | [Смотреть видео](https://youtu.be/UyqW78ENa04) |
+| 6 | Коробка с крышкой | [06-box-with-lid.sc](06-box-with-lid.sc) | [Коробка](06-box.stl) · [Крышка](06-lid.stl) | [Смотреть видео](https://youtu.be/XzWM9sGOUVQ) |
 
 ## Скачать
 

@@ -10,6 +10,7 @@ Todos os modelos dos vídeos, grátis para abrir, modificar e imprimir.
 | 3 | Botão recartilhado | [03-botao-recartilhado.sc](03-botao-recartilhado.sc) | [03-botao-recartilhado.stl](03-botao-recartilhado.stl) | [Ver o vídeo](https://youtu.be/T-5ShLpHwOw) |
 | 4 | Suporte de prateleira | [04-suporte-de-prateleira.sc](04-suporte-de-prateleira.sc) | [04-suporte-de-prateleira.stl](04-suporte-de-prateleira.stl) | [Ver o vídeo](https://youtu.be/w-jh8JmR834) |
 | 5 | Caixa organizadora | [05-caixa-organizadora.sc](05-caixa-organizadora.sc) | [05-caixa-organizadora.stl](05-caixa-organizadora.stl) | [Ver o vídeo](https://youtu.be/u_1uOPzGSBs) |
+| 6 | Caixa com tampa | [06-caixa-com-tampa.sc](06-caixa-com-tampa.sc) | [Caixa](06-caixa.stl) · [Tampa](06-tampa.stl) | [Ver o vídeo](https://youtu.be/XPpGmJLLWD0) |
 
 ## Baixar
 

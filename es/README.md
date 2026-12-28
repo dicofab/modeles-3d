@@ -10,6 +10,7 @@ Todos los modelos de los vídeos, gratis para abrir, modificar e imprimir.
 | 3 | Pomo moleteado | [03-pomo-moleteado.sc](03-pomo-moleteado.sc) | [03-pomo-moleteado.stl](03-pomo-moleteado.stl) | [Ver el vídeo](https://youtu.be/TLb_-_XVx-U) |
 | 4 | Escuadra para estante | [04-escuadra-para-estante.sc](04-escuadra-para-estante.sc) | [04-escuadra-para-estante.stl](04-escuadra-para-estante.stl) | [Ver el vídeo](https://youtu.be/r9Zkmp-fD9Y) |
 | 5 | Caja organizadora | [05-caja-organizadora.sc](05-caja-organizadora.sc) | [05-caja-organizadora.stl](05-caja-organizadora.stl) | [Ver el vídeo](https://youtu.be/8_31Wz0gd2g) |
+| 6 | Caja con tapa | [06-caja-con-tapa.sc](06-caja-con-tapa.sc) | [Caja](06-caja.stl) · [Tapa](06-tapa.stl) | [Ver el vídeo](https://youtu.be/JKuO2XAxgm4) |
 
 ## Descargar
 

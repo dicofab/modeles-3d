@@ -10,6 +10,7 @@ All the models from the videos, free to open, change and print.
 | 3 | Knurled knob | [03-knurled-knob.sc](03-knurled-knob.sc) | [03-knurled-knob.stl](03-knurled-knob.stl) | [Watch the video](https://youtu.be/8BEMElSxFtM) |
 | 4 | Shelf bracket | [04-shelf-bracket.sc](04-shelf-bracket.sc) | [04-shelf-bracket.stl](04-shelf-bracket.stl) | [Watch the video](https://youtu.be/3kswst5SOto) |
 | 5 | Storage box | [05-storage-box.sc](05-storage-box.sc) | [05-storage-box.stl](05-storage-box.stl) | [Watch the video](https://youtu.be/ZyMTxa8uSbQ) |
+| 6 | Box with lid | [06-box-with-lid.sc](06-box-with-lid.sc) | [Box](06-box.stl) · [Lid](06-lid.stl) | [Watch the video](https://youtu.be/Khi4v3Ew0Mw) |
 
 ## Download
 
