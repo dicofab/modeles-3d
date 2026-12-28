@@ -8,12 +8,13 @@ All the models from the videos, free to open, change and print.
 | 1 | Cable winder | [01-cable-winder.sc](01-cable-winder.sc) | [01-cable-winder.stl](01-cable-winder.stl) | [Watch the video](https://youtu.be/vDpsVkX_drM) |
 | 2 | Phone stand | [02-phone-stand.sc](02-phone-stand.sc) | [02-phone-stand.stl](02-phone-stand.stl) | [Watch the video](https://youtu.be/xpLBm3MHx6E) |
 | 3 | Knurled knob | [03-knurled-knob.sc](03-knurled-knob.sc) | [03-knurled-knob.stl](03-knurled-knob.stl) | [Watch the video](https://youtu.be/8BEMElSxFtM) |
+| 4 | Shelf bracket | [04-shelf-bracket.sc](04-shelf-bracket.sc) | [04-shelf-bracket.stl](04-shelf-bracket.stl) | [Watch the video](https://youtu.be/3kswst5SOto) |
 
 ## Download
 
 Open the file you want, then click the download button, top right.
 
-`.sc` files open in SolidCraft (version 0.74 or newer). `.stl` files are for 3D printing.
+`.sc` files open in SolidCraft (version 0.75 or newer). `.stl` files are for 3D printing.
 
 ## Set up the navigation cube
 

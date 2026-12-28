@@ -8,12 +8,13 @@ Todos os modelos dos vídeos, grátis para abrir, modificar e imprimir.
 | 1 | Enrolador de cabo | [01-enrolador-de-cabo.sc](01-enrolador-de-cabo.sc) | [01-enrolador-de-cabo.stl](01-enrolador-de-cabo.stl) | [Ver o vídeo](https://youtu.be/TfEXgOqSpnw) |
 | 2 | Suporte de celular | [02-suporte-de-celular.sc](02-suporte-de-celular.sc) | [02-suporte-de-celular.stl](02-suporte-de-celular.stl) | [Ver o vídeo](https://youtu.be/y6PKAFI_y94) |
 | 3 | Botão recartilhado | [03-botao-recartilhado.sc](03-botao-recartilhado.sc) | [03-botao-recartilhado.stl](03-botao-recartilhado.stl) | [Ver o vídeo](https://youtu.be/T-5ShLpHwOw) |
+| 4 | Suporte de prateleira | [04-suporte-de-prateleira.sc](04-suporte-de-prateleira.sc) | [04-suporte-de-prateleira.stl](04-suporte-de-prateleira.stl) | [Ver o vídeo](https://youtu.be/w-jh8JmR834) |
 
 ## Baixar
 
 Abra o arquivo que quiser e clique no botão de download, no canto superior direito.
 
-Os arquivos `.sc` abrem no SolidCraft (versão 0.74 ou mais recente). Os arquivos `.stl` servem para a impressão 3D.
+Os arquivos `.sc` abrem no SolidCraft (versão 0.75 ou mais recente). Os arquivos `.stl` servem para a impressão 3D.
 
 ## Instalar o cubo de navegação
 

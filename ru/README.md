@@ -8,12 +8,13 @@
 | 1 | Катушка для кабеля | [01-cable-winder.sc](01-cable-winder.sc) | [01-cable-winder.stl](01-cable-winder.stl) | [Смотреть видео](https://youtu.be/LHvRAEVrbGA) |
 | 2 | Подставка для телефона | [02-phone-stand.sc](02-phone-stand.sc) | [02-phone-stand.stl](02-phone-stand.stl) | [Смотреть видео](https://youtu.be/y8zvoz1Cwuo) |
 | 3 | Ручка с накаткой | [03-knurled-knob.sc](03-knurled-knob.sc) | [03-knurled-knob.stl](03-knurled-knob.stl) | [Смотреть видео](https://youtu.be/3Dhh-8usDlM) |
+| 4 | Кронштейн для полки | [04-shelf-bracket.sc](04-shelf-bracket.sc) | [04-shelf-bracket.stl](04-shelf-bracket.stl) | [Смотреть видео](https://youtu.be/9uzAk5JcP_M) |
 
 ## Скачать
 
 Откройте нужный файл и нажмите кнопку загрузки справа вверху.
 
-Файлы `.sc` открываются в SolidCraft (версия 0.74 или новее). Файлы `.stl` нужны для 3D-печати.
+Файлы `.sc` открываются в SolidCraft (версия 0.75 или новее). Файлы `.stl` нужны для 3D-печати.
 
 ## Установить навигационный куб
 

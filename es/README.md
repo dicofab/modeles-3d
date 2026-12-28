@@ -8,12 +8,13 @@ Todos los modelos de los vídeos, gratis para abrir, modificar e imprimir.
 | 1 | Enrollador de cables | [01-enrollador-de-cables.sc](01-enrollador-de-cables.sc) | [01-enrollador-de-cables.stl](01-enrollador-de-cables.stl) | [Ver el vídeo](https://youtu.be/-lQIZLp1DBA) |
 | 2 | Soporte para el móvil | [02-soporte-para-movil.sc](02-soporte-para-movil.sc) | [02-soporte-para-movil.stl](02-soporte-para-movil.stl) | [Ver el vídeo](https://youtu.be/0HImJOZ-tMg) |
 | 3 | Pomo moleteado | [03-pomo-moleteado.sc](03-pomo-moleteado.sc) | [03-pomo-moleteado.stl](03-pomo-moleteado.stl) | [Ver el vídeo](https://youtu.be/TLb_-_XVx-U) |
+| 4 | Escuadra para estante | [04-escuadra-para-estante.sc](04-escuadra-para-estante.sc) | [04-escuadra-para-estante.stl](04-escuadra-para-estante.stl) | [Ver el vídeo](https://youtu.be/r9Zkmp-fD9Y) |
 
 ## Descargar
 
 Abre el archivo que quieras y haz clic en el botón de descarga, arriba a la derecha.
 
-Los archivos `.sc` se abren con SolidCraft (versión 0.74 o posterior). Los archivos `.stl` sirven para la impresión 3D.
+Los archivos `.sc` se abren con SolidCraft (versión 0.75 o posterior). Los archivos `.stl` sirven para la impresión 3D.
 
 ## Instalar el cubo de navegación
 

@@ -8,12 +8,13 @@ Tous les modèles des vidéos, à ouvrir, modifier et imprimer gratuitement.
 | 1 | Enrouleur de câble | [01-enrouleur-de-cable.sc](01-enrouleur-de-cable.sc) | [01-enrouleur-de-cable.stl](01-enrouleur-de-cable.stl) | [Voir la vidéo](https://youtu.be/NnWvyFLCC9M) |
 | 2 | Support de téléphone | [02-support-de-telephone.sc](02-support-de-telephone.sc) | [02-support-de-telephone.stl](02-support-de-telephone.stl) | [Voir la vidéo](https://youtu.be/qtt3s4Qk3pA) |
 | 3 | Bouton moleté | [03-bouton-molete.sc](03-bouton-molete.sc) | [03-bouton-molete.stl](03-bouton-molete.stl) | [Voir la vidéo](https://youtu.be/5caeajNneNM) |
+| 4 | Équerre d'étagère | [04-equerre-d-etagere.sc](04-equerre-d-etagere.sc) | [04-equerre-d-etagere.stl](04-equerre-d-etagere.stl) | [Voir la vidéo](https://youtu.be/5q1lCffd-BI) |
 
 ## Télécharger
 
 Ouvrez le fichier voulu, puis cliquez sur le bouton de téléchargement, en haut à droite.
 
-Les fichiers `.sc` s'ouvrent avec SolidCraft (version 0.74 ou plus récente). Les fichiers `.stl` servent à l'impression 3D.
+Les fichiers `.sc` s'ouvrent avec SolidCraft (version 0.75 ou plus récente). Les fichiers `.stl` servent à l'impression 3D.
 
 ## Installer le cube de navigation
 
