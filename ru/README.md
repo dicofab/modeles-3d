@@ -11,6 +11,8 @@
 | 4 | Кронштейн для полки | [04-shelf-bracket.sc](04-shelf-bracket.sc) | [04-shelf-bracket.stl](04-shelf-bracket.stl) | [Смотреть видео](https://youtu.be/9uzAk5JcP_M) |
 | 5 | Коробка для мелочей | [05-storage-box.sc](05-storage-box.sc) | [05-storage-box.stl](05-storage-box.stl) | [Смотреть видео](https://youtu.be/UyqW78ENa04) |
 | 6 | Коробка с крышкой | [06-box-with-lid.sc](06-box-with-lid.sc) | [Коробка](06-box.stl) · [Крышка](06-lid.stl) | [Смотреть видео](https://youtu.be/XzWM9sGOUVQ) |
+| 7 | Коробка с петлёй | [07-hinged-box.sc](07-hinged-box.sc) | [Коробка](07-box.stl) · [Крышка](07-lid.stl) | - |
+| 7 | Бонус: петля внутри | [07-inside-hinge.sc](07-inside-hinge.sc) | [Коробка](07-inside-hinge-box.stl) · [Крышка](07-inside-hinge-lid.stl) | - |
 
 ## Скачать
 

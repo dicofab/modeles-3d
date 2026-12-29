@@ -11,6 +11,8 @@ Todos os modelos dos vídeos, grátis para abrir, modificar e imprimir.
 | 4 | Suporte de prateleira | [04-suporte-de-prateleira.sc](04-suporte-de-prateleira.sc) | [04-suporte-de-prateleira.stl](04-suporte-de-prateleira.stl) | [Ver o vídeo](https://youtu.be/w-jh8JmR834) |
 | 5 | Caixa organizadora | [05-caixa-organizadora.sc](05-caixa-organizadora.sc) | [05-caixa-organizadora.stl](05-caixa-organizadora.stl) | [Ver o vídeo](https://youtu.be/u_1uOPzGSBs) |
 | 6 | Caixa com tampa | [06-caixa-com-tampa.sc](06-caixa-com-tampa.sc) | [Caixa](06-caixa.stl) · [Tampa](06-tampa.stl) | [Ver o vídeo](https://youtu.be/XPpGmJLLWD0) |
+| 7 | Caixa com dobradiça | [07-caixa-com-dobradica.sc](07-caixa-com-dobradica.sc) | [Caixa](07-caixa.stl) · [Tampa](07-tampa.stl) | - |
+| 7 | Bônus: dobradiça interna | [07-dobradica-interna.sc](07-dobradica-interna.sc) | [Caixa](07-dobradica-interna-caixa.stl) · [Tampa](07-dobradica-interna-tampa.stl) | - |
 
 ## Baixar
 
