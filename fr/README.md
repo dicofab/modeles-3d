@@ -11,8 +11,8 @@ Tous les modèles des vidéos, à ouvrir, modifier et imprimer gratuitement.
 | 4 | Équerre d'étagère | [04-equerre-d-etagere.sc](04-equerre-d-etagere.sc) | [04-equerre-d-etagere.stl](04-equerre-d-etagere.stl) | [Voir la vidéo](https://youtu.be/5q1lCffd-BI) |
 | 5 | Boîte de rangement | [05-boite-de-rangement.sc](05-boite-de-rangement.sc) | [05-boite-de-rangement.stl](05-boite-de-rangement.stl) | [Voir la vidéo](https://youtu.be/nAefznZ81kc) |
 | 6 | Boîte avec couvercle | [06-boite-avec-couvercle.sc](06-boite-avec-couvercle.sc) | [Boîte](06-boite.stl) · [Couvercle](06-couvercle.stl) | [Voir la vidéo](https://youtu.be/Sk9bpAPwObo) |
-| 7 | Boîte à charnière | [07-boite-a-charniere.sc](07-boite-a-charniere.sc) | [Boîte](07-boite.stl) · [Couvercle](07-couvercle.stl) | - |
-| 7 | Bonus : charnière intérieure | [07-charniere-interieure.sc](07-charniere-interieure.sc) | [Boîte](07-charniere-interieure-boite.stl) · [Couvercle](07-charniere-interieure-couvercle.stl) | - |
+| 7 | Boîte à charnière | [07-boite-a-charniere.sc](07-boite-a-charniere.sc) | [Boîte](07-boite.stl) · [Couvercle](07-couvercle.stl) | [Voir la vidéo](https://youtu.be/89mKaKNfpog) |
+| 7 | Bonus : charnière intérieure | [07-charniere-interieure.sc](07-charniere-interieure.sc) | [Boîte](07-charniere-interieure-boite.stl) · [Couvercle](07-charniere-interieure-couvercle.stl) | [Voir la vidéo](https://youtu.be/89mKaKNfpog) |
 
 ## Télécharger
 

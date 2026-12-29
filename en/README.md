@@ -11,8 +11,8 @@ All the models from the videos, free to open, change and print.
 | 4 | Shelf bracket | [04-shelf-bracket.sc](04-shelf-bracket.sc) | [04-shelf-bracket.stl](04-shelf-bracket.stl) | [Watch the video](https://youtu.be/3kswst5SOto) |
 | 5 | Storage box | [05-storage-box.sc](05-storage-box.sc) | [05-storage-box.stl](05-storage-box.stl) | [Watch the video](https://youtu.be/ZyMTxa8uSbQ) |
 | 6 | Box with lid | [06-box-with-lid.sc](06-box-with-lid.sc) | [Box](06-box.stl) · [Lid](06-lid.stl) | [Watch the video](https://youtu.be/Khi4v3Ew0Mw) |
-| 7 | Hinged box | [07-hinged-box.sc](07-hinged-box.sc) | [Box](07-box.stl) · [Lid](07-lid.stl) | - |
-| 7 | Bonus: inside hinge | [07-inside-hinge.sc](07-inside-hinge.sc) | [Box](07-inside-hinge-box.stl) · [Lid](07-inside-hinge-lid.stl) | - |
+| 7 | Hinged box | [07-hinged-box.sc](07-hinged-box.sc) | [Box](07-box.stl) · [Lid](07-lid.stl) | [Watch the video](https://youtu.be/j6c_x9p7S-Y) |
+| 7 | Bonus: inside hinge | [07-inside-hinge.sc](07-inside-hinge.sc) | [Box](07-inside-hinge-box.stl) · [Lid](07-inside-hinge-lid.stl) | [Watch the video](https://youtu.be/j6c_x9p7S-Y) |
 
 ## Download
 

@@ -13,8 +13,8 @@
 | 4 | حامل رف | [‎04-shelf-bracket.sc](04-shelf-bracket.sc) | [‎04-shelf-bracket.stl](04-shelf-bracket.stl) | [شاهد الفيديو](https://youtu.be/Q2kEpRKurrM) |
 | 5 | علبة تخزين | [‎05-storage-box.sc](05-storage-box.sc) | [‎05-storage-box.stl](05-storage-box.stl) | [شاهد الفيديو](https://youtu.be/z3WJ1M8QrdY) |
 | 6 | علبة بغطاء | [‎06-box-with-lid.sc](06-box-with-lid.sc) | [العلبة](06-box.stl) · [الغطاء](06-lid.stl) | [شاهد الفيديو](https://youtu.be/aUWlyYOyrYA) |
-| 7 | علبة بمفصلة | [‎07-hinged-box.sc](07-hinged-box.sc) | [العلبة](07-box.stl) · [الغطاء](07-lid.stl) | - |
-| 7 | إضافة: المفصلة في الداخل | [‎07-inside-hinge.sc](07-inside-hinge.sc) | [العلبة](07-inside-hinge-box.stl) · [الغطاء](07-inside-hinge-lid.stl) | - |
+| 7 | علبة بمفصلة | [‎07-hinged-box.sc](07-hinged-box.sc) | [العلبة](07-box.stl) · [الغطاء](07-lid.stl) | [شاهد الفيديو](https://youtu.be/v_K-fTx_3mY) |
+| 7 | إضافة: المفصلة في الداخل | [‎07-inside-hinge.sc](07-inside-hinge.sc) | [العلبة](07-inside-hinge-box.stl) · [الغطاء](07-inside-hinge-lid.stl) | [شاهد الفيديو](https://youtu.be/v_K-fTx_3mY) |
 
 ## التنزيل
 
