@@ -13,12 +13,13 @@ Tous les modèles des vidéos, à ouvrir, modifier et imprimer gratuitement.
 | 6 | Boîte avec couvercle | [06-boite-avec-couvercle.sc](06-boite-avec-couvercle.sc) | [Boîte](06-boite.stl) · [Couvercle](06-couvercle.stl) | [Voir la vidéo](https://youtu.be/Sk9bpAPwObo) |
 | 7 | Boîte à charnière | [07-boite-a-charniere.sc](07-boite-a-charniere.sc) | [Boîte](07-boite.stl) · [Couvercle](07-couvercle.stl) | [Voir la vidéo](https://youtu.be/89mKaKNfpog) |
 | 7 | Bonus : charnière intérieure | [07-charniere-interieure.sc](07-charniere-interieure.sc) | [Boîte](07-charniere-interieure-boite.stl) · [Couvercle](07-charniere-interieure-couvercle.stl) | [Voir la vidéo](https://youtu.be/89mKaKNfpog) |
+| 8 | Porte-clés personnalisé | [08-porte-cles.sc](08-porte-cles.sc) | [08-porte-cles.stl](08-porte-cles.stl) · [Dessin du chat](chat.svg) | [Voir la vidéo](https://youtu.be/35s62-VWAw4) |
 
 ## Télécharger
 
 Ouvrez le fichier voulu, puis cliquez sur le bouton de téléchargement, en haut à droite.
 
-Les fichiers `.sc` s'ouvrent avec SolidCraft (version 0.75 ou plus récente). Les fichiers `.stl` servent à l'impression 3D.
+Les fichiers `.sc` s'ouvrent avec SolidCraft (version 0.76 ou plus récente). Les fichiers `.stl` servent à l'impression 3D.
 
 ## Installer le cube de navigation
 

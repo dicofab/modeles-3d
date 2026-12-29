@@ -15,12 +15,13 @@
 | 6 | علبة بغطاء | [‎06-box-with-lid.sc](06-box-with-lid.sc) | [العلبة](06-box.stl) · [الغطاء](06-lid.stl) | [شاهد الفيديو](https://youtu.be/aUWlyYOyrYA) |
 | 7 | علبة بمفصلة | [‎07-hinged-box.sc](07-hinged-box.sc) | [العلبة](07-box.stl) · [الغطاء](07-lid.stl) | [شاهد الفيديو](https://youtu.be/v_K-fTx_3mY) |
 | 7 | إضافة: المفصلة في الداخل | [‎07-inside-hinge.sc](07-inside-hinge.sc) | [العلبة](07-inside-hinge-box.stl) · [الغطاء](07-inside-hinge-lid.stl) | [شاهد الفيديو](https://youtu.be/v_K-fTx_3mY) |
+| 8 | حامل مفاتيح مخصص | [‎08-keychain.sc](08-keychain.sc) | [‎08-keychain.stl](08-keychain.stl) · [رسم القط](cat.svg) | [شاهد الفيديو](https://youtu.be/0Nf3By_FSXM) |
 
 ## التنزيل
 
 افتح الملف الذي تريده، ثم انقر على زر التنزيل في الأعلى على اليمين.
 
-تُفتح ملفات `.sc` ببرنامج SolidCraft (الإصدار 0.75 أو أحدث). أما ملفات `.stl` فهي للطباعة ثلاثية الأبعاد.
+تُفتح ملفات `.sc` ببرنامج SolidCraft (الإصدار 0.76 أو أحدث). أما ملفات `.stl` فهي للطباعة ثلاثية الأبعاد.
 
 ## تثبيت مكعب التنقل
 

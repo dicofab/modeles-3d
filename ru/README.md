@@ -13,12 +13,13 @@
 | 6 | Коробка с крышкой | [06-box-with-lid.sc](06-box-with-lid.sc) | [Коробка](06-box.stl) · [Крышка](06-lid.stl) | [Смотреть видео](https://youtu.be/XzWM9sGOUVQ) |
 | 7 | Коробка с петлёй | [07-hinged-box.sc](07-hinged-box.sc) | [Коробка](07-box.stl) · [Крышка](07-lid.stl) | [Смотреть видео](https://youtu.be/z9bHCAIcM1I) |
 | 7 | Бонус: петля внутри | [07-inside-hinge.sc](07-inside-hinge.sc) | [Коробка](07-inside-hinge-box.stl) · [Крышка](07-inside-hinge-lid.stl) | [Смотреть видео](https://youtu.be/z9bHCAIcM1I) |
+| 8 | Именной брелок | [08-keychain.sc](08-keychain.sc) | [08-keychain.stl](08-keychain.stl) · [Рисунок котика](cat.svg) | [Смотреть видео](https://youtu.be/smDw4d1BB90) |
 
 ## Скачать
 
 Откройте нужный файл и нажмите кнопку загрузки справа вверху.
 
-Файлы `.sc` открываются в SolidCraft (версия 0.75 или новее). Файлы `.stl` нужны для 3D-печати.
+Файлы `.sc` открываются в SolidCraft (версия 0.76 или новее). Файлы `.stl` нужны для 3D-печати.
 
 ## Установить навигационный куб
 

@@ -13,12 +13,13 @@ Todos os modelos dos vídeos, grátis para abrir, modificar e imprimir.
 | 6 | Caixa com tampa | [06-caixa-com-tampa.sc](06-caixa-com-tampa.sc) | [Caixa](06-caixa.stl) · [Tampa](06-tampa.stl) | [Ver o vídeo](https://youtu.be/XPpGmJLLWD0) |
 | 7 | Caixa com dobradiça | [07-caixa-com-dobradica.sc](07-caixa-com-dobradica.sc) | [Caixa](07-caixa.stl) · [Tampa](07-tampa.stl) | [Ver o vídeo](https://youtu.be/924KZ3czWYY) |
 | 7 | Bônus: dobradiça interna | [07-dobradica-interna.sc](07-dobradica-interna.sc) | [Caixa](07-dobradica-interna-caixa.stl) · [Tampa](07-dobradica-interna-tampa.stl) | [Ver o vídeo](https://youtu.be/924KZ3czWYY) |
+| 8 | Chaveiro personalizado | [08-chaveiro.sc](08-chaveiro.sc) | [08-chaveiro.stl](08-chaveiro.stl) · [Desenho do gato](gato.svg) | [Ver o vídeo](https://youtu.be/YSoZF32n4ag) |
 
 ## Baixar
 
 Abra o arquivo que quiser e clique no botão de download, no canto superior direito.
 
-Os arquivos `.sc` abrem no SolidCraft (versão 0.75 ou mais recente). Os arquivos `.stl` servem para a impressão 3D.
+Os arquivos `.sc` abrem no SolidCraft (versão 0.76 ou mais recente). Os arquivos `.stl` servem para a impressão 3D.
 
 ## Instalar o cubo de navegação
 
