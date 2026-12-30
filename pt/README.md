@@ -15,6 +15,7 @@ Todos os modelos dos vídeos, grátis para abrir, modificar e imprimir.
 | 7 | Bônus: dobradiça interna | [07-dobradica-interna.sc](07-dobradica-interna.sc) | [Caixa](07-dobradica-interna-caixa.stl) · [Tampa](07-dobradica-interna-tampa.stl) | [Ver o vídeo](https://youtu.be/924KZ3czWYY) |
 | 8 | Chaveiro personalizado | [08-chaveiro.sc](08-chaveiro.sc) | [08-chaveiro.stl](08-chaveiro.stl) · [Desenho do gato](gato.svg) | [Ver o vídeo](https://youtu.be/YSoZF32n4ag) |
 | 9 | Cachepô torcido | [09-cachepo.sc](09-cachepo.sc) | [09-cachepo.stl](09-cachepo.stl) | [Ver o vídeo](https://youtu.be/zh-kF4c2TL0) |
+| 10 | Pote de rosca | [10-pote-de-rosca.sc](10-pote-de-rosca.sc) | [Pote](10-pote.3mf) · [Tampa](10-tampa.3mf) | [Ver o vídeo](https://youtu.be/2zVYgkVEmEA) |
 
 ## Baixar
 
