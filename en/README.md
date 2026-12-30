@@ -14,6 +14,7 @@ All the models from the videos, free to open, change and print.
 | 7 | Hinged box | [07-hinged-box.sc](07-hinged-box.sc) | [Box](07-box.stl) · [Lid](07-lid.stl) | [Watch the video](https://youtu.be/j6c_x9p7S-Y) |
 | 7 | Bonus: inside hinge | [07-inside-hinge.sc](07-inside-hinge.sc) | [Box](07-inside-hinge-box.stl) · [Lid](07-inside-hinge-lid.stl) | [Watch the video](https://youtu.be/j6c_x9p7S-Y) |
 | 8 | Custom keychain | [08-keychain.sc](08-keychain.sc) | [08-keychain.stl](08-keychain.stl) · [Cat drawing](cat.svg) | [Watch the video](https://youtu.be/pwPO7qQfNUQ) |
+| 9 | Twisted planter | [09-twisted-planter.sc](09-twisted-planter.sc) | [09-twisted-planter.stl](09-twisted-planter.stl) | [Watch the video](https://youtu.be/GjggtA9MKp8) |
 
 ## Download
 

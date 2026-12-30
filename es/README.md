@@ -14,6 +14,7 @@ Todos los modelos de los vídeos, gratis para abrir, modificar e imprimir.
 | 7 | Caja con bisagra | [07-caja-con-bisagra.sc](07-caja-con-bisagra.sc) | [Caja](07-caja.stl) · [Tapa](07-tapa.stl) | [Ver el vídeo](https://youtu.be/EuCoT8Pb2Sg) |
 | 7 | Extra: bisagra interior | [07-bisagra-interior.sc](07-bisagra-interior.sc) | [Caja](07-bisagra-interior-caja.stl) · [Tapa](07-bisagra-interior-tapa.stl) | [Ver el vídeo](https://youtu.be/EuCoT8Pb2Sg) |
 | 8 | Llavero personalizado | [08-llavero.sc](08-llavero.sc) | [08-llavero.stl](08-llavero.stl) · [Dibujo del gato](gato.svg) | [Ver el vídeo](https://youtu.be/cy2HSCOJSzQ) |
+| 9 | Cubremacetas torcido | [09-cubremacetas.sc](09-cubremacetas.sc) | [09-cubremacetas.stl](09-cubremacetas.stl) | [Ver el vídeo](https://youtu.be/lI0kN7nlXUM) |
 
 ## Descargar
 

@@ -16,6 +16,7 @@
 | 7 | علبة بمفصلة | [‎07-hinged-box.sc](07-hinged-box.sc) | [العلبة](07-box.stl) · [الغطاء](07-lid.stl) | [شاهد الفيديو](https://youtu.be/v_K-fTx_3mY) |
 | 7 | إضافة: المفصلة في الداخل | [‎07-inside-hinge.sc](07-inside-hinge.sc) | [العلبة](07-inside-hinge-box.stl) · [الغطاء](07-inside-hinge-lid.stl) | [شاهد الفيديو](https://youtu.be/v_K-fTx_3mY) |
 | 8 | حامل مفاتيح مخصص | [‎08-keychain.sc](08-keychain.sc) | [‎08-keychain.stl](08-keychain.stl) · [رسم القط](cat.svg) | [شاهد الفيديو](https://youtu.be/0Nf3By_FSXM) |
+| 9 | غلاف أصيص حلزوني | [‎09-twisted-planter.sc](09-twisted-planter.sc) | [‎09-twisted-planter.stl](09-twisted-planter.stl) | [شاهد الفيديو](https://youtu.be/j6FPhmwfQpg) |
 
 ## التنزيل
 

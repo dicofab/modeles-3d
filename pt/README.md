@@ -14,6 +14,7 @@ Todos os modelos dos vídeos, grátis para abrir, modificar e imprimir.
 | 7 | Caixa com dobradiça | [07-caixa-com-dobradica.sc](07-caixa-com-dobradica.sc) | [Caixa](07-caixa.stl) · [Tampa](07-tampa.stl) | [Ver o vídeo](https://youtu.be/924KZ3czWYY) |
 | 7 | Bônus: dobradiça interna | [07-dobradica-interna.sc](07-dobradica-interna.sc) | [Caixa](07-dobradica-interna-caixa.stl) · [Tampa](07-dobradica-interna-tampa.stl) | [Ver o vídeo](https://youtu.be/924KZ3czWYY) |
 | 8 | Chaveiro personalizado | [08-chaveiro.sc](08-chaveiro.sc) | [08-chaveiro.stl](08-chaveiro.stl) · [Desenho do gato](gato.svg) | [Ver o vídeo](https://youtu.be/YSoZF32n4ag) |
+| 9 | Cachepô torcido | [09-cachepo.sc](09-cachepo.sc) | [09-cachepo.stl](09-cachepo.stl) | [Ver o vídeo](https://youtu.be/zh-kF4c2TL0) |
 
 ## Baixar
 

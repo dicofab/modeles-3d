@@ -14,6 +14,7 @@ Tous les modèles des vidéos, à ouvrir, modifier et imprimer gratuitement.
 | 7 | Boîte à charnière | [07-boite-a-charniere.sc](07-boite-a-charniere.sc) | [Boîte](07-boite.stl) · [Couvercle](07-couvercle.stl) | [Voir la vidéo](https://youtu.be/89mKaKNfpog) |
 | 7 | Bonus : charnière intérieure | [07-charniere-interieure.sc](07-charniere-interieure.sc) | [Boîte](07-charniere-interieure-boite.stl) · [Couvercle](07-charniere-interieure-couvercle.stl) | [Voir la vidéo](https://youtu.be/89mKaKNfpog) |
 | 8 | Porte-clés personnalisé | [08-porte-cles.sc](08-porte-cles.sc) | [08-porte-cles.stl](08-porte-cles.stl) · [Dessin du chat](chat.svg) | [Voir la vidéo](https://youtu.be/35s62-VWAw4) |
+| 9 | Cache-pot torsadé | [09-cache-pot.sc](09-cache-pot.sc) | [09-cache-pot.stl](09-cache-pot.stl) | [Voir la vidéo](https://youtu.be/mB1MLR0UiKQ) |
 
 ## Télécharger
 

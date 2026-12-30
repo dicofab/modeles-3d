@@ -14,6 +14,7 @@
 | 7 | Коробка с петлёй | [07-hinged-box.sc](07-hinged-box.sc) | [Коробка](07-box.stl) · [Крышка](07-lid.stl) | [Смотреть видео](https://youtu.be/z9bHCAIcM1I) |
 | 7 | Бонус: петля внутри | [07-inside-hinge.sc](07-inside-hinge.sc) | [Коробка](07-inside-hinge-box.stl) · [Крышка](07-inside-hinge-lid.stl) | [Смотреть видео](https://youtu.be/z9bHCAIcM1I) |
 | 8 | Именной брелок | [08-keychain.sc](08-keychain.sc) | [08-keychain.stl](08-keychain.stl) · [Рисунок котика](cat.svg) | [Смотреть видео](https://youtu.be/smDw4d1BB90) |
+| 9 | Витое кашпо | [09-twisted-planter.sc](09-twisted-planter.sc) | [09-twisted-planter.stl](09-twisted-planter.stl) | [Смотреть видео](https://youtu.be/cjI4PYG3PJQ) |
 
 ## Скачать
 
