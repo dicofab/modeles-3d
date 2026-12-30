@@ -17,6 +17,7 @@
 | 7 | إضافة: المفصلة في الداخل | [‎07-inside-hinge.sc](07-inside-hinge.sc) | [العلبة](07-inside-hinge-box.stl) · [الغطاء](07-inside-hinge-lid.stl) | [شاهد الفيديو](https://youtu.be/v_K-fTx_3mY) |
 | 8 | حامل مفاتيح مخصص | [‎08-keychain.sc](08-keychain.sc) | [‎08-keychain.stl](08-keychain.stl) · [رسم القط](cat.svg) | [شاهد الفيديو](https://youtu.be/0Nf3By_FSXM) |
 | 9 | غلاف أصيص حلزوني | [‎09-twisted-planter.sc](09-twisted-planter.sc) | [‎09-twisted-planter.stl](09-twisted-planter.stl) | [شاهد الفيديو](https://youtu.be/j6FPhmwfQpg) |
+| 10 | وعاء بغطاء لولبي | [‎10-screw-top-jar.sc](10-screw-top-jar.sc) | [الوعاء](10-jar.3mf) · [الغطاء](10-jar-lid.3mf) | [شاهد الفيديو](https://youtu.be/ps-eO73mUyA) |
 
 ## التنزيل
 
