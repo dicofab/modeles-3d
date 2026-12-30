@@ -18,6 +18,7 @@
 | 8 | حامل مفاتيح مخصص | [‎08-keychain.sc](08-keychain.sc) | [‎08-keychain.stl](08-keychain.stl) · [رسم القط](cat.svg) | [شاهد الفيديو](https://youtu.be/0Nf3By_FSXM) |
 | 9 | غلاف أصيص حلزوني | [‎09-twisted-planter.sc](09-twisted-planter.sc) | [‎09-twisted-planter.stl](09-twisted-planter.stl) | [شاهد الفيديو](https://youtu.be/j6FPhmwfQpg) |
 | 10 | وعاء بغطاء لولبي | [‎10-screw-top-jar.sc](10-screw-top-jar.sc) | [الوعاء](10-jar.3mf) · [الغطاء](10-jar-lid.3mf) | [شاهد الفيديو](https://youtu.be/ps-eO73mUyA) |
+| 11 | قطعة اختبار الخلوص | [‎11-clearance-test.sc](11-clearance-test.sc) | [الصفيحة](11-plate.3mf) · [العمود](11-pin.3mf) | [شاهد الفيديو](https://youtu.be/vFTzw_M2hTo) |
 
 ## التنزيل
 

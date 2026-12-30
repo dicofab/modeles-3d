@@ -16,6 +16,7 @@ All the models from the videos, free to open, change and print.
 | 8 | Custom keychain | [08-keychain.sc](08-keychain.sc) | [08-keychain.stl](08-keychain.stl) · [Cat drawing](cat.svg) | [Watch the video](https://youtu.be/pwPO7qQfNUQ) |
 | 9 | Twisted planter | [09-twisted-planter.sc](09-twisted-planter.sc) | [09-twisted-planter.stl](09-twisted-planter.stl) | [Watch the video](https://youtu.be/GjggtA9MKp8) |
 | 10 | Screw-top jar | [10-screw-top-jar.sc](10-screw-top-jar.sc) | [Jar](10-jar.3mf) · [Lid](10-jar-lid.3mf) | [Watch the video](https://youtu.be/GXi7OVIFXgs) |
+| 11 | Clearance test piece | [11-clearance-test.sc](11-clearance-test.sc) | [Plate](11-plate.3mf) · [Pin](11-pin.3mf) | [Watch the video](https://youtu.be/4PP0XIwkBtU) |
 
 ## Download
 
