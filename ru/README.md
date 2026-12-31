@@ -17,6 +17,7 @@
 | 9 | Витое кашпо | [09-twisted-planter.sc](09-twisted-planter.sc) | [09-twisted-planter.stl](09-twisted-planter.stl) | [Смотреть видео](https://youtu.be/cjI4PYG3PJQ) |
 | 10 | Банка с винтовой крышкой | [10-screw-top-jar.sc](10-screw-top-jar.sc) | [Банка](10-jar.3mf) · [Крышка](10-jar-lid.3mf) | [Смотреть видео](https://youtu.be/kwdh7_M8u6Q) |
 | 11 | Пробная деталь для зазоров | [11-clearance-test.sc](11-clearance-test.sc) | [Пластина](11-plate.3mf) · [Стержень](11-pin.3mf) | [Смотреть видео](https://youtu.be/brjTMTycoXY) |
+| 12 | Маяк с тайником | [Начало](12-lighthouse-start.sc) · [Готовая модель](12-lighthouse-complete.sc) | [Кирпичи](bricks.svg) · [Колесо](wheel.svg) | [Смотреть видео](https://youtu.be/hjCINL1GBwA) |
 
 ## Скачать
 

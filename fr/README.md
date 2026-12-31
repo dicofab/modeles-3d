@@ -17,6 +17,7 @@ Tous les modèles des vidéos, à ouvrir, modifier et imprimer gratuitement.
 | 9 | Cache-pot torsadé | [09-cache-pot.sc](09-cache-pot.sc) | [09-cache-pot.stl](09-cache-pot.stl) | [Voir la vidéo](https://youtu.be/mB1MLR0UiKQ) |
 | 10 | Bocal à vis | [10-bocal-a-vis.sc](10-bocal-a-vis.sc) | [Bocal](10-bocal.3mf) · [Couvercle](10-couvercle.3mf) | [Voir la vidéo](https://youtu.be/Gu_KkYUuXEs) |
 | 11 | Pièce d'essai des jeux | [11-piece-essai-jeux.sc](11-piece-essai-jeux.sc) | [Plaque](11-plaque.3mf) · [Tige](11-tige.3mf) | [Voir la vidéo](https://youtu.be/QMsMO6Rg84I) |
+| 12 | Phare à cachette | [Départ](12-phare-depart.sc) · [Complet](12-phare-complet.sc) | [Briques](briques.svg) · [Roue](roue.svg) | [Voir la vidéo](https://youtu.be/LtHP1VyPp9s) |
 
 ## Télécharger
 
