@@ -20,6 +20,7 @@
 | 10 | وعاء بغطاء لولبي | [‎10-screw-top-jar.sc](10-screw-top-jar.sc) | [الوعاء](10-jar.3mf) · [الغطاء](10-jar-lid.3mf) | [شاهد الفيديو](https://youtu.be/ps-eO73mUyA) |
 | 11 | قطعة اختبار الخلوص | [‎11-clearance-test.sc](11-clearance-test.sc) | [الصفيحة](11-plate.3mf) · [العمود](11-pin.3mf) | [شاهد الفيديو](https://youtu.be/vFTzw_M2hTo) |
 | 12 | منارة بمخبأ سري | [البداية](12-lighthouse-start.sc) · [الكامل](12-lighthouse-complete.sc) | [الطوب](bricks.svg) · [العجلة](wheel.svg) | [شاهد الفيديو](https://youtu.be/arQK0ZR07s0) |
+| 13 | لوحة حامل الرف بأبعادها | [‎04-shelf-bracket.sc](04-shelf-bracket.sc) | [‎04-shelf-bracket.stl](04-shelf-bracket.stl) | [شاهد الفيديو](https://youtu.be/2Sdl0dFG3yc) |
 
 ## التنزيل
 

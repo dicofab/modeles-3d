@@ -18,6 +18,7 @@ Tous les modèles des vidéos, à ouvrir, modifier et imprimer gratuitement.
 | 10 | Bocal à vis | [10-bocal-a-vis.sc](10-bocal-a-vis.sc) | [Bocal](10-bocal.3mf) · [Couvercle](10-couvercle.3mf) | [Voir la vidéo](https://youtu.be/Gu_KkYUuXEs) |
 | 11 | Pièce d'essai des jeux | [11-piece-essai-jeux.sc](11-piece-essai-jeux.sc) | [Plaque](11-plaque.3mf) · [Tige](11-tige.3mf) | [Voir la vidéo](https://youtu.be/QMsMO6Rg84I) |
 | 12 | Phare à cachette | [Départ](12-phare-depart.sc) · [Complet](12-phare-complet.sc) | [Briques](briques.svg) · [Roue](roue.svg) | [Voir la vidéo](https://youtu.be/LtHP1VyPp9s) |
+| 13 | Plan coté de l'équerre | [04-equerre-d-etagere.sc](04-equerre-d-etagere.sc) | [04-equerre-d-etagere.stl](04-equerre-d-etagere.stl) | [Voir la vidéo](https://youtu.be/I7Nh3SQ0Hk4) |
 
 ## Télécharger
 

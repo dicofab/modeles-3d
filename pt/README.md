@@ -18,6 +18,7 @@ Todos os modelos dos vídeos, grátis para abrir, modificar e imprimir.
 | 10 | Pote de rosca | [10-pote-de-rosca.sc](10-pote-de-rosca.sc) | [Pote](10-pote.3mf) · [Tampa](10-tampa.3mf) | [Ver o vídeo](https://youtu.be/2zVYgkVEmEA) |
 | 11 | Peça de teste de folgas | [11-peca-de-teste.sc](11-peca-de-teste.sc) | [Placa](11-placa.3mf) · [Haste](11-haste.3mf) | [Ver o vídeo](https://youtu.be/hOtgj9Aroqs) |
 | 12 | Farol com esconderijo | [Início](12-farol-inicio.sc) · [Completo](12-farol-completo.sc) | [Tijolos](tijolos.svg) · [Roda](roda.svg) | [Ver o vídeo](https://youtu.be/-I7CQ2widXU) |
+| 13 | Desenho cotado do suporte | [04-suporte-de-prateleira.sc](04-suporte-de-prateleira.sc) | [04-suporte-de-prateleira.stl](04-suporte-de-prateleira.stl) | [Ver o vídeo](https://youtu.be/iHo7CyTSH14) |
 
 ## Baixar
 

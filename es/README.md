@@ -18,6 +18,7 @@ Todos los modelos de los vídeos, gratis para abrir, modificar e imprimir.
 | 10 | Tarro con rosca | [10-tarro-con-rosca.sc](10-tarro-con-rosca.sc) | [Tarro](10-tarro.3mf) · [Tapa](10-tapa.3mf) | [Ver el vídeo](https://youtu.be/x5xwXaz4oZ8) |
 | 11 | Pieza de prueba de holguras | [11-pieza-de-prueba.sc](11-pieza-de-prueba.sc) | [Placa](11-placa.3mf) · [Vástago](11-vastago.3mf) | [Ver el vídeo](https://youtu.be/iuOuaio0WPY) |
 | 12 | Faro con escondite | [Inicio](12-faro-inicio.sc) · [Completo](12-faro-completo.sc) | [Ladrillos](ladrillos.svg) · [Rueda](rueda.svg) | [Ver el vídeo](https://youtu.be/0Uq8GOVN68U) |
+| 13 | Plano acotado de la escuadra | [04-escuadra-para-estante.sc](04-escuadra-para-estante.sc) | [04-escuadra-para-estante.stl](04-escuadra-para-estante.stl) | [Ver el vídeo](https://youtu.be/4pgqihv9jUA) |
 
 ## Descargar
 

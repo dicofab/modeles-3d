@@ -18,6 +18,7 @@ All the models from the videos, free to open, change and print.
 | 10 | Screw-top jar | [10-screw-top-jar.sc](10-screw-top-jar.sc) | [Jar](10-jar.3mf) · [Lid](10-jar-lid.3mf) | [Watch the video](https://youtu.be/GXi7OVIFXgs) |
 | 11 | Clearance test piece | [11-clearance-test.sc](11-clearance-test.sc) | [Plate](11-plate.3mf) · [Pin](11-pin.3mf) | [Watch the video](https://youtu.be/4PP0XIwkBtU) |
 | 12 | Hiding-place lighthouse | [Start](12-lighthouse-start.sc) · [Complete](12-lighthouse-complete.sc) | [Bricks](bricks.svg) · [Wheel](wheel.svg) | [Watch the video](https://youtu.be/ZV-zR1nInUA) |
+| 13 | Dimensioned drawing of the bracket | [04-shelf-bracket.sc](04-shelf-bracket.sc) | [04-shelf-bracket.stl](04-shelf-bracket.stl) | [Watch the video](https://youtu.be/Jb5x5S8kLDI) |
 
 ## Download
 
